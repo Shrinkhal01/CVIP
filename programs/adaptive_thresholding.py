@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-img = cv2.read('image2.jpg',cv2.IMAGE_GRAYSCALE)
+img = cv2.imread('image2.jpg',cv2.IMREAD_GRAYSCALE)
 
 # the real workers are below
 adaptive_mean = cv2.adaptiveThreshold(
